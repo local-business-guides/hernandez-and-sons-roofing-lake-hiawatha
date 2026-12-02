@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://local-business-guides.github.io/hernandez-and-sons-roofing-lake-hiawatha/sitemap.xml
+Sitemap: https://local-business-guides.github.io/hernandez-and-sons-roofing-lake-hiawatha/news-sitemap.xml
